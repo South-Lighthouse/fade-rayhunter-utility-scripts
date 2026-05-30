@@ -1,0 +1,25 @@
+# ── API keys ──────────────────────────────────────────────────────────────────
+config.py
+
+# ── tower location cache ───────────────────────────────────────────────────────
+tower_cache.csv
+*.bak
+
+# ── raw capture files (anywhere in the tree) ──────────────────────────────────
+*.pcapng
+*.pcap
+*.qmdl
+
+# ── processed capture output (files inside capture subfolders) ────────────────
+# Each subfolder created by process.py is also added here automatically.
+*/output.csv
+*/enriched.csv
+*/map.html
+
+# ── Claude Code project data ──────────────────────────────────────────────────
+.claude/
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
